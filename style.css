@@ -1,0 +1,48 @@
+body{
+    font-family: Arial;
+    text-align: center;
+    background: skyblue;
+    
+}
+nav{
+    background: gray;
+    padding: 10px;
+}
+nav a{
+    color:blue;
+    text-decoration: none;
+    margin: 15px;
+    font-size: 19px;
+}
+
+table{
+    margin: auto;
+    border-collapse: collapse;
+}
+th,td{
+    padding: 10px;
+
+}
+.gallery{
+    
+    gap:20px;
+    justify-content: center;
+    flex-wrap: nowrap;
+    
+}
+.gallery img{
+    width: 250px;
+    height: 180px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.back-btn{
+    font-size: 20px;
+    font-weight: bold;
+    color: blue;
+    text-decoration: none;
+    text-align: center;
+    margin-top: 20px;
+    
+}
